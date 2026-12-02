@@ -13,13 +13,13 @@
 <body>
 
 <h1>YT Metrics</h1>
-<p>YT Metrics is a private, single-user tool. It reads analytics for YouTube channels that its developer owns, so the developer can see views, retention and click-through rates in one place. It is not offered to the public and has no other users.</p>
+<p>YT Metrics is a private, single-user tool. It reads analytics for YouTube channels that its developer owns, so the developer can see views, retention and click-through rates in one place, and it uploads the developer's own finished videos to those same channels. It is not offered to the public and has no other users.</p>
 
 <h2 id="privacy">Privacy policy</h2>
-<p>Last updated: 2 December 2026.</p>
+<p>Last updated: 2 December 2026 (upload added).</p>
 <ul>
-  <li><strong>What the tool accesses.</strong> With the read-only scopes <code>youtube.readonly</code> and <code>yt-analytics.readonly</code>, it reads channel and video metadata and channel analytics (views, watch time, retention, traffic sources, impressions and click-through rate) for channels that the signed-in user owns.</li>
-  <li><strong>How the data is used.</strong> Only to produce reports for the channel owner. The tool never uploads, edits or deletes anything on YouTube.</li>
+  <li><strong>What the tool accesses.</strong> With the read-only scopes <code>youtube.readonly</code> and <code>yt-analytics.readonly</code>, it reads channel and video metadata and channel analytics (views, watch time, retention, traffic sources, impressions and click-through rate) for channels that the signed-in user owns. With the <code>youtube.force-ssl</code> scope, it uploads videos that the owner produced to the owner's own channels and sets their title, description, tags, translated titles and descriptions, thumbnail, privacy status and publishing time.</li>
+  <li><strong>How the data is used.</strong> Only to produce reports for the channel owner and to publish the owner's own videos on the owner's channels. The tool does not delete videos, does not post comments and does not act on channels the owner does not own.</li>
   <li><strong>Where it is stored.</strong> Access tokens and analytics reports are stored only on the developer's own computer. Nothing is sold, shared with third parties or used for advertising.</li>
   <li><strong>Google API Services User Data Policy.</strong> The tool's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</li>
   <li><strong>Revoking access.</strong> Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Revoking stops all further reading; local reports can be deleted by the developer on request.</li>
@@ -27,7 +27,7 @@
 </ul>
 
 <h2 id="terms">Terms of service</h2>
-<p>This tool is provided for the developer's personal use, as is, without warranty. It only reads data that the signed-in user is authorised to see and never changes anything on YouTube. Use of YouTube data is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+<p>This tool is provided for the developer's personal use, as is, without warranty. It only reads data that the signed-in user is authorised to see, and it only uploads and edits the owner's own videos on the owner's own channels. Use of YouTube data is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 
 </body>
 </html>
